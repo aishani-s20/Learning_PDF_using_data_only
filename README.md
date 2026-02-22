@@ -3,6 +3,13 @@
 This repository contains a Generative Adversarial Network (GAN) designed to learn the unknown probability density function (PDF) of a transformed random variable using only data samples, without assuming any parametric form.
 ---
 
+## 📊 Dataset Details
+
+* **Name:** India Air Quality Data
+* **Source:** [Kaggle - India Air Quality Data](https://www.kaggle.com/datasets/shrutibhargava94/india-air-quality-data)
+* **Feature Used:** The model specifically extracts the **$NO_2$ (Nitrogen Dioxide) concentration** column from the dataset, which serves as the base feature (`x`).
+---
+
 ## 📋 Deliverables
 
 ### 1. Transformation Parameters
@@ -22,12 +29,13 @@ The GAN consists of two Multi-Layer Perceptrons (MLPs) built using PyTorch:
     * **Output:** 1 unit using a Sigmoid activation function to output the probability (real vs. fake).
 
 ### 3. PDF Plot Obtained from GAN Samples
+<img width="584" height="455" alt="learned_pdf" src="https://github.com/user-attachments/assets/470564b8-ee96-48c4-8d9c-c1fb82ebfa9a" />
 
-![PDF learned by GAN](images/learned_pdf.png)
 *Figure 1: Histogram density estimation of the probability density generated from 10,000 generator samples.*
 
-![Comparison: Real vs GAN](images/comparison_plot.png)
-*Figure 2: Overlay comparison of the Real $z$ distribution and the GAN-generated $z_f$ distribution.*
+<img width="565" height="413" alt="comparison_plot" src="https://github.com/user-attachments/assets/ab8b06a1-b69d-4518-8c71-133099e264c4" />
+
+*Figure 2: Overlay comparison of the Real (z) distribution and the GAN-generated (z<sub>f</sub>) distribution.*
 
 ### 4. Observations
 
